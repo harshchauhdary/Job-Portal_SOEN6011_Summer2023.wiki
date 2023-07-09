@@ -36,8 +36,8 @@ Location: Zoom
 - Discussed task breakdown for team members as below
 
 **3. Task Distribution and Roles:**
-- The team discussed task distribution and assigned roles for the project.
-- The following tasks and roles were identified:
+- The team discussed assigned roles for the project.
+- The following roles were identified:
    - Project Manager: A K M Saifun Nabi
    - Front-end Developer: Sahil Jayeshbhai Kalathiya, Harsh Chaudhary
    - Back-end Developer: Sahil Jayeshbhai Kalathiya, Harsh Chaudhary
