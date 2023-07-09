@@ -39,8 +39,8 @@ Location: Zoom
 - The team discussed task distribution and assigned roles for the project.
 - The following tasks and roles were identified:
    - Project Manager: A K M Saifun Nabi
-   - Front-end Developer: Sahil Jayeshbhai Kalathiya
-   - Back-end Developer: Harsh Chaudhary
+   - Front-end Developer: Sahil Jayeshbhai Kalathiya, Harsh Chaudhary
+   - Back-end Developer: Sahil Jayeshbhai Kalathiya, Harsh Chaudhary
    - UX/UI Designer: 
    - QA/Test Engineer: Bhargav Virendra Bhutwala
    - Database Administrator: Neha Sudhir Himane
