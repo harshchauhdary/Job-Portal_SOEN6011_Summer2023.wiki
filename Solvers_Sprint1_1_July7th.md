@@ -9,7 +9,7 @@ Location: Zoom
 - A K M Saifun Nabi
 - Neha Sudhir Himane
 - Sahil Jayeshbhai Kalathiya
-- Harsh Chaudharyz
+- Harsh Chaudhary
 
 ### Agenda:
 1. Discussion on Technologies to Use
@@ -38,12 +38,12 @@ Location: Zoom
 **3. Task Distribution and Roles:**
 - The team discussed task distribution and assigned roles for the project.
 - The following tasks and roles were identified:
-   - Project Manager: 
-   - Front-end Developer: 
-   - Back-end Developer: 
+   - Project Manager: A K M Saifun Nabi
+   - Front-end Developer: Sahil Jayeshbhai Kalathiya
+   - Back-end Developer: Harsh Chaudhary
    - UX/UI Designer: 
-   - QA/Test Engineer: 
-   - Database Administrator: 
+   - QA/Test Engineer: Bhargav Virendra Bhutwala
+   - Database Administrator: Neha Sudhir Himane
 - The team agreed to use a collaborative approach and encourage cross-functional collaboration where necessary.
 - Deadlines and milestones were discussed, and the team will work in sprints to ensure progress and timely delivery.
 
