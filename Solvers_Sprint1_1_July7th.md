@@ -39,16 +39,14 @@ Location: Zoom
 - The team discussed assigned roles for the project.
 - The following roles were identified:
    - Project Manager: A K M Saifun Nabi
-   - Front-end Developer: Sahil Jayeshbhai Kalathiya, Harsh Chaudhary
-   - Back-end Developer: Sahil Jayeshbhai Kalathiya, Harsh Chaudhary
-   - UX/UI Designer: 
-   - QA/Test Engineer: Bhargav Virendra Bhutwala
+   - Front-end/Back-end Developers: Sahil Jayeshbhai Kalathiya, Harsh Chaudhary, Bhargav Virendra Bhutwala
+   - QA/Test Engineer: 
    - Database Administrator: Neha Sudhir Himane
 - The team agreed to use a collaborative approach and encourage cross-functional collaboration where necessary.
 - Deadlines and milestones were discussed, and the team will work in sprints to ensure progress and timely delivery.
 
 ### Next Meeting:
-- The next meeting is scheduled for .
-- The agenda for the next meeting will include .
+- Date: Yet to be decided.
+- The agenda for the next meeting will be Sprint 2.
 
 ***
