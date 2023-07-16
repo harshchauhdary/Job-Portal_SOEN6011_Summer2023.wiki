@@ -1,3 +1,5 @@
+# Wiki Index
+
 ### Sprint Documentation
 1. [Sprint 1 Ducumentation](https://github.com/harshchauhdary/Solvers-Soen6011summer2023/wiki/Sprint-1-Documentation)
 
