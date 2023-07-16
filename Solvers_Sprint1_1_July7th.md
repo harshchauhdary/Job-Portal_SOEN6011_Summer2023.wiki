@@ -27,7 +27,7 @@ Location: Zoom
    - Version Control: GitHub
 - After a thorough discussion, the team decided on the following technologies:
    - Front-end: HTML, CSS, JS
-   - Back-end: Flask
+   - Back-end: Django
    - Database: PostgreSQL
    - Version Control: GitHub
 
