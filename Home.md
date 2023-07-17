@@ -7,4 +7,7 @@
 1. [Solvers_Sprint1_1_July7th](https://github.com/harshchauhdary/Solvers-Soen6011summer2023/wiki/Solvers_Sprint1_1_July7th)
 2. [Solvers_Sprint2_1_July15th](https://github.com/harshchauhdary/Solvers-Soen6011summer2023/wiki/Solvers_Sprint2_1_July15th)
 
+### Others
+1. [Database Design](https://github.com/harshchauhdary/Solvers-Soen6011summer2023/wiki/Database-Design)
+
 ***
