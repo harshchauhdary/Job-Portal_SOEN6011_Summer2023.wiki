@@ -16,7 +16,6 @@
 
 The objective of this project is to provide a career services platform where the students (people looking for jobs) will be able to post and update their portfolio and the employers should be able to post jobs. With the help of this, you can carry out a job head hunting in your own comfort. This benefits job-seeking candidates and employers to shortlist their potential job and employee respectively. This can also help employers find specific candidates as per their requirements along with job seekers being able to tailor their profile as per the market.
 
-## Team Members and Roles
 
 ## Team Members and Roles
 
@@ -33,29 +32,28 @@ The objective of this project is to provide a career services platform where the
 
 ## Sprint 2 User Stories Backlog with Task Breakdown
 
-| **Sprint** | **User Story/Product backlog** | **Tasks** | **Assigned To** |
-| --- | --- | --- | --- |
-|
- | 1 | As an employer I want to post jobs so that prospective candidates can apply in the portal | Code UI |  Harsh Chaudhary |
-| Design Database | Neha Sudhir Himane  |
-| Write Test Fixtures | A K M Saifun Nabi |
-| Code Backend | Sahil Kalathiya |
-| Execute tests | Neha Sudhir Himane A K M Saifun Nabi |
-| 2 | As a candidate I want to build or upload a resume so that I can apply for jobs with that later | Code UI |  Harsh Chaudhary |
-| Design Database | Neha Sudhir Himane  |
-| Write Test Fixtures | A K M Saifun Nabi |
-| Code Backend | Sahil Kalathiya |
-| Execute tests | Neha Sudhir Himane A K M Saifun Nabi |
-| 3 | As a candidate I want to browse all the available jobs so that I can apply accordingly which matches my criteria | Code UI |  Harsh Chaudhary |
-| Design Database | Neha Sudhir Himane  |
-| Write Test Fixtures | A K M Saifun Nabi |
-| Code Backend | Adwait Sambare |
-| Execute tests | Neha Sudhir Himane A K M Saifun Nabi |
-| 4 | As a candidate I want to apply to different job offer so that I can show my interest for that position | Code UI |  Harsh Chaudhary |
-| Design Database | Neha Sudhir Himane  |
-| Write Test Fixtures | A K M Saifun Nabi |
-| Code Backend | Bhargav Virendra Bhutwala |
-| Execute tests | Neha Sudhir Himane A K M Saifun Nabi |
+| **Sprint** | **Number** | **User Story/Product backlog** | **Tasks** | **Assigned To** |
+| --- | --- | --- | --- | --- |
+| Sprint 1 | 1 | As an employer I want to post jobs so that prospective candidates can apply in the portal | Code UI |  Harsh Chaudhary |
+|||| Design Database | Neha Sudhir Himane  |
+|||| Write Test Fixtures | A K M Saifun Nabi |
+|||| Code Backend | Sahil Kalathiya |
+|||| Execute tests | Neha Sudhir Himane A K M Saifun Nabi |
+|Sptint 2| 2 | As a candidate I want to build or upload a resume so that I can apply for jobs with that later | Code UI |  Harsh Chaudhary |
+|||| Design Database | Neha Sudhir Himane  |
+|||| Write Test Fixtures | A K M Saifun Nabi |
+|||| Code Backend | Sahil Kalathiya |
+|||| Execute tests | Neha Sudhir Himane A K M Saifun Nabi |
+|Sprint 3| 3 | As a candidate I want to browse all the available jobs so that I can apply accordingly which matches my criteria | Code UI |  Harsh Chaudhary |
+|||| Design Database | Neha Sudhir Himane  |
+|||| Write Test Fixtures | A K M Saifun Nabi |
+|||| Code Backend | Adwait Sambare |
+|||| Execute tests | Neha Sudhir Himane A K M Saifun Nabi |
+|Sprint 4| 4 | As a candidate I want to apply to different job offer so that I can show my interest for that position | Code UI |  Harsh Chaudhary |
+|||| Design Database | Neha Sudhir Himane  |
+|||| Write Test Fixtures | A K M Saifun Nabi |
+|||| Code Backend | Bhargav Virendra Bhutwala |
+|||| Execute tests | Neha Sudhir Himane A K M Saifun Nabi |
 
 Besides this, we also implemented the four user stories from Sprint 1 which are mentioned below:
 
