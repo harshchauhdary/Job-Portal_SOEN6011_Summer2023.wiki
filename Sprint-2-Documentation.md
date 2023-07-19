@@ -57,35 +57,34 @@ The objective of this project is to provide a career services platform where the
 
 Besides this, we also implemented the four user stories from Sprint 1 which are mentioned below:
 
-| **Sprint** | **User Story/Product backlog** | **Tasks** | **Total Hours** |
-| --- | --- | --- | --- |
-| Sprint 1 | 1 | As a candidate, I want to create my profile so that I can apply to jobs. | Code UI |  Harsh Chaudhary |
+| **Sprint** | **Number** | **User Story/Product backlog** | **Tasks** | **Assigned To** |
 | --- | --- | --- | --- | --- |
-| Design Database | Neha Sudhir Himane  |
-| Write Test Fixtures | A K M Saifun Nabi |
-| Code Backend | Adwait Sambare |
-| Execute tests | Neha Sudhir Himane A K M Saifun Nabi |
-| 2 | As an employer I want to create my profile so that I can post jobs. | Code UI |  Harsh Chaudhary |
-| Design Database | Neha Sudhir Himane  |
-| Write Test Fixtures | A K M Saifun Nabi |
-| Code Backend | Bhargav Virendra Bhutwala |
-| Execute tests | Neha Sudhir Himane A K M Saifun Nabi |
-| 3 | As an admin I want to view or modify all the users in the system so that I can maintain the system  | Code UI |  Harsh Chaudhary |
-| Design Database | Neha Sudhir Himane  |
-| Write Test Fixtures | A K M Saifun Nabi |
-| Code Backend | Adwait Sambare |
-| Execute tests | Neha Sudhir Himane A K M Saifun Nabi |
+| Sprint 1 | 1 | As a candidate, I want to create my profile so that I can apply to jobs. | Code UI |  Harsh Chaudhary |
+|||| Design Database | Neha Sudhir Himane  |
+|||| Write Test Fixtures | A K M Saifun Nabi |
+|||| Code Backend | Adwait Sambare |
+|||| Execute tests | Neha Sudhir Himane A K M Saifun Nabi |
+|| 2 | As an employer I want to create my profile so that I can post jobs. | Code UI |  Harsh Chaudhary |
+|||| Design Database | Neha Sudhir Himane  |
+|||| Write Test Fixtures | A K M Saifun Nabi |
+|||| Code Backend | Bhargav Virendra Bhutwala |
+|||| Execute tests | Neha Sudhir Himane A K M Saifun Nabi |
+|| 3 | As an admin I want to view or modify all the users in the system so that I can maintain the system  | Code UI |  Harsh Chaudhary |
+|||| Design Database | Neha Sudhir Himane  |
+|||| Write Test Fixtures | A K M Saifun Nabi |
+|||| Code Backend | Adwait Sambare |
+|||| Execute tests | Neha Sudhir Himane A K M Saifun Nabi |
 
 ## User Stories Backlog for Sprint 3
 
-| **User Story/Product backlog** |
-| --- |
+|**Number**| **User Story/Product backlog** |
+| --- | --- |
 | 1 | As a candidate I want to track the post by all employers so that I can get updated about all the happenings |
 | 2 | As a employer I want to track application by candidates so that I can find out the candidate easily |
 | 3 | As an admin I want to manage all user profile so that I can search and update them as required |
 | 4 | As an admin I want to manage all job posting by employers so that I can search and update them as required |
 
-## Open Issues
+## Open Issues / Milestones
 
 We will implement the below issues in Sprint 3:
 
