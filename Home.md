@@ -3,6 +3,7 @@
 ### Sprint Documentation
 1. [Sprint 1 Documentation](https://github.com/harshchauhdary/Solvers-Soen6011summer2023/wiki/Sprint-1-Documentation)
 2. [Sprint 2 Documentation](https://github.com/harshchauhdary/Solvers-Soen6011summer2023/wiki/Sprint-2-Documentation)
+3. [Sprint 3 Documentation](https://github.com/harshchauhdary/Solvers-Soen6011summer2023/wiki/Sprint-3-Documentation)
 
 ### Meeting Minutes
 1. [Solvers_Sprint1_1_July7th](https://github.com/harshchauhdary/Solvers-Soen6011summer2023/wiki/Solvers_Sprint1_1_July7th)
