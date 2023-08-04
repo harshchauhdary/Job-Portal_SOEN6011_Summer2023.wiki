@@ -11,7 +11,9 @@
 3. [Solvers_Sprint3_1_July22nd](https://github.com/harshchauhdary/Solvers-Soen6011summer2023/wiki/Solvers_Sprint3_1_July22nd)
 
 ### Others
-1. [Database Design](https://github.com/harshchauhdary/Solvers-Soen6011summer2023/wiki/Database-Design)
+1. [Gantt Chart](https://github.com/harshchauhdary/Solvers-Soen6011summer2023/wiki/Gantt-Chart)
+
+2. [Database Design](https://github.com/harshchauhdary/Solvers-Soen6011summer2023/wiki/Database-Design)
 
 ### Test case document
 1. [Test Case Form Sprint 2.pdf](https://github.com/harshchauhdary/Solvers-Soen6011summer2023/files/12100885/Test.Case.Form.Sprint.2.pdf)
