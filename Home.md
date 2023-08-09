@@ -9,6 +9,7 @@
 1. [Solvers_Sprint1_1_July7th](https://github.com/harshchauhdary/Solvers-Soen6011summer2023/wiki/Solvers_Sprint1_1_July7th)
 2. [Solvers_Sprint2_1_July15th](https://github.com/harshchauhdary/Solvers-Soen6011summer2023/wiki/Solvers_Sprint2_1_July15th)
 3. [Solvers_Sprint3_1_July22nd](https://github.com/harshchauhdary/Solvers-Soen6011summer2023/wiki/Solvers_Sprint3_1_July22nd)
+3. [Solvers_Sprint4_1_August2nd](https://github.com/harshchauhdary/Solvers-Soen6011summer2023/wiki/Solvers_Sprint4_1_August2nd)
 
 ### Others
 1. [Gantt Chart](https://github.com/harshchauhdary/Solvers-Soen6011summer2023/wiki/Gantt-Chart)
