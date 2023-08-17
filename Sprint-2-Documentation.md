@@ -39,17 +39,17 @@ The objective of this project is to provide a career services platform where the
 |||| Write Test Fixtures | A K M Saifun Nabi |
 |||| Code Backend | Sahil Kalathiya |
 |||| Execute tests | Neha Sudhir Himane A K M Saifun Nabi |
-|Sptint 2| 2 | As a candidate I want to build or upload a resume so that I can apply for jobs with that later | Code UI |  Harsh Chaudhary |
+|| 2 | As a candidate I want to build or upload a resume so that I can apply for jobs with that later | Code UI |  Harsh Chaudhary |
 |||| Design Database | Neha Sudhir Himane  |
 |||| Write Test Fixtures | A K M Saifun Nabi |
 |||| Code Backend | Sahil Kalathiya |
 |||| Execute tests | Neha Sudhir Himane A K M Saifun Nabi |
-|Sprint 3| 3 | As a candidate I want to browse all the available jobs so that I can apply accordingly which matches my criteria | Code UI |  Harsh Chaudhary |
+|| 3 | As a candidate I want to browse all the available jobs so that I can apply accordingly which matches my criteria | Code UI |  Harsh Chaudhary |
 |||| Design Database | Neha Sudhir Himane  |
 |||| Write Test Fixtures | A K M Saifun Nabi |
 |||| Code Backend | Adwait Sambare |
 |||| Execute tests | Neha Sudhir Himane A K M Saifun Nabi |
-|Sprint 4| 4 | As a candidate I want to apply to different job offer so that I can show my interest for that position | Code UI |  Harsh Chaudhary |
+|| 4 | As a candidate I want to apply to different job offer so that I can show my interest for that position | Code UI |  Harsh Chaudhary |
 |||| Design Database | Neha Sudhir Himane  |
 |||| Write Test Fixtures | A K M Saifun Nabi |
 |||| Code Backend | Bhargav Virendra Bhutwala |
