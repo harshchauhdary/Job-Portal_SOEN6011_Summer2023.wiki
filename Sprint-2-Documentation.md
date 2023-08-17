@@ -34,7 +34,7 @@ The objective of this project is to provide a career services platform where the
 
 | **Sprint** | **Number** | **User Story/Product backlog** | **Tasks** | **Assigned To** |
 | --- | --- | --- | --- | --- |
-| Sprint 1 | 1 | As an employer I want to post jobs so that prospective candidates can apply in the portal | Code UI |  Harsh Chaudhary |
+| Sprint 2 | 1 | As an employer I want to post jobs so that prospective candidates can apply in the portal | Code UI |  Harsh Chaudhary |
 |||| Design Database | Neha Sudhir Himane  |
 |||| Write Test Fixtures | A K M Saifun Nabi |
 |||| Code Backend | Sahil Kalathiya |
