@@ -12,12 +12,15 @@
 3. [Solvers_Sprint3_1_July22nd](https://github.com/harshchauhdary/Solvers-Soen6011summer2023/wiki/Solvers_Sprint3_1_July22nd)
 4. [Solvers_Sprint4_1_August2nd](https://github.com/harshchauhdary/Solvers-Soen6011summer2023/wiki/Solvers_Sprint4_1_August2nd)
 
+### Diagrams
+1. [UML Class Diagram](https://github.com/harshchauhdary/Solvers-Soen6011summer2023/wiki/UML-Class-Diagram)
+2. [Architecture Diagram](https://github.com/harshchauhdary/Solvers-Soen6011summer2023/wiki/Architecture-Diagram)
+
+### UAT
+1. [Acceptance Tests](https://github.com/harshchauhdary/Solvers-Soen6011summer2023/wiki/Acceptance-Tests)
+
 ### Others
 1. [Gantt Chart](https://github.com/harshchauhdary/Solvers-Soen6011summer2023/wiki/Gantt-Chart)
 2. [Database Design](https://github.com/harshchauhdary/Solvers-Soen6011summer2023/wiki/Database-Design)
-3. [UML Class Diagram](https://github.com/harshchauhdary/Solvers-Soen6011summer2023/wiki/UML-Class-Diagram)
-4. [Architecture Diagram](https://github.com/harshchauhdary/Solvers-Soen6011summer2023/wiki/Architecture-Diagram)
 
-### Test case document
-1. [Acceptance Tests](https://github.com/harshchauhdary/Solvers-Soen6011summer2023/wiki/Acceptance-Tests)
 ***
