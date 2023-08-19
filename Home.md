@@ -19,5 +19,5 @@
 4. [Architecture Diagram](https://github.com/harshchauhdary/Solvers-Soen6011summer2023/wiki/Architecture-Diagram)
 
 ### Test case document
-1. [Test Case Form Sprint 2.pdf](https://github.com/harshchauhdary/Solvers-Soen6011summer2023/files/12100885/Test.Case.Form.Sprint.2.pdf)
+1. [Acceptance Tests](https://github.com/harshchauhdary/Solvers-Soen6011summer2023/wiki/Acceptance-Tests)
 ***
