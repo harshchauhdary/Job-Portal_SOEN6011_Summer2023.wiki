@@ -1,1 +1,1 @@
-&copy; 2023 Career Service Portal. All rights reserved.
+&copy; 2023 Career Services Application. All rights reserved.
