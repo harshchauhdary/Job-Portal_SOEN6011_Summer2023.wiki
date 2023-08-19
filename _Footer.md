@@ -1,0 +1,1 @@
+&copy; 2023 Career Service Portal. All rights reserved.
